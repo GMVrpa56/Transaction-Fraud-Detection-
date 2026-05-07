@@ -22,3 +22,6 @@ Machine learning project for detecting fraudulent financial transactions.
 
 ## Results
 Achieved 89% recall and 98% precision.
+
+## Dataset
+Dataset not uploaded due to GitHub file size limitations.
